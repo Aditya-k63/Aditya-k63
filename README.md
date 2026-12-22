@@ -1,8 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,45:111827,100:4F46E5&height=230&section=header&text=Aditya%20Kumar&fontSize=54&fontColor=ffffff&fontAlignY=34&desc=AI%20%2F%20ML%20Engineer%20%E2%80%A2%20GenAI%20%E2%80%A2%20Backend%20Engineering&descSize=18&descAlignY=57&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,45:111827,100:4F46E5&height=230&section=header&text=Aditya%20Kumar&fontSize=54&fontColor=ffffff&fontAlignY=34&desc=AI%2FML%20Intern%20%40%20GrowMar%20%E2%80%A2%20GenAI%20%E2%80%A2%20SDE%20%2F%20Backend&descSize=18&descAlignY=57&animation=fadeIn" width="100%"/>
 
 ### Building intelligent systems that are practical, reliable, and production-ready.
+
+**AI/ML Intern @ GrowMar** · B.Tech CS (AI & ML) '27 · Bhopal, India · Open to AI/ML, GenAI, Data Science & SDE/backend roles
 
 <a href="https://github.com/Aditya-k63"><img src="https://img.shields.io/badge/GitHub-Aditya--k63-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 <a href="https://www.linkedin.com/in/aditya-kumar1407"><img src="https://img.shields.io/badge/LinkedIn-Aditya%20Kumar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -53,13 +55,13 @@ My work sits at the intersection of **Generative AI, Retrieval-Augmented Generat
 <div align="center">
 
 ### Languages
-<img src="https://skillicons.dev/icons?i=python,sql,bash" alt="Languages"/>
+<img src="https://skillicons.dev/icons?i=python,java,typescript,sql,bash" alt="Languages"/>
 
 ### AI / ML
 <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" alt="AI ML"/>
 
 ### Backend & Data
-<img src="https://skillicons.dev/icons?i=fastapi,postgres,redis,neo4j" alt="Backend and databases"/>
+<img src="https://skillicons.dev/icons?i=fastapi,spring,postgres,redis,neo4j" alt="Backend and databases"/>
 
 ### Tools & Infrastructure
 <img src="https://skillicons.dev/icons?i=docker,git,githubactions,linux,vscode" alt="Tools"/>
@@ -143,6 +145,33 @@ My work sits at the intersection of **Generative AI, Retrieval-Augmented Generat
 - Session state, human-in-the-loop input, FastAPI service, Docker + CI/CD
 
 → **Repository:** [Autonomous-Task-Planning-System](https://github.com/Aditya-k63/Autonomous-Task-Planning-System)
+
+### 07 - LinkHub: URL Shortener & Analytics Platform
+**FastAPI + PostgreSQL + Redis + Celery — cache-aside redirects, atomic rate limiting, and click analytics.**
+
+- Cache-aside Redis redirect path, atomic Lua rate limiting, JWT auth, click analytics, QR codes, password-protected links, TTL expiration
+- Alembic migrations, Docker Compose, Celery worker; live on Vercel
+- Benchmark-oriented repository with tests and clean API boundaries
+
+**Repository:** [LinkHub](https://github.com/Aditya-k63/LinkHub) · **Live:** [link-hub-two-amber.vercel.app](https://link-hub-two-amber.vercel.app/)
+
+### 08 - PayFlow: Payment Processing Platform
+**Java 17 + Spring Boot 3 microservices with a double-entry ledger and idempotency guarantees.**
+
+- Microservices architecture with Resilience4j fault tolerance, idempotency keys, and Flyway migrations
+- Double-entry ledger design enforcing balanced postings for every money movement
+- PostgreSQL persistence, Dockerized services, and integration tests
+
+**Repository:** [payflow](https://github.com/Aditya-k63/payflow)
+
+### 09 - InsightBoard: Multi-Tenant Product Analytics
+**Next.js + TypeScript analytics service where pre-aggregated rollups deliver 19.7x faster reads at 200k events.**
+
+- Multi-tenant event ingestion and analytics with tenant-scoped access
+- Pre-aggregated rollup tables answering dashboard queries far faster than raw scans
+- PostgreSQL + Redis, Docker, live on Vercel
+
+**Repository:** [insightboard](https://github.com/Aditya-k63/insightboard) · **Live:** [insightboard-wine.vercel.app](https://insightboard-wine.vercel.app/)
 
 ### More Projects
 [CRAG — Corrective RAG](https://github.com/Aditya-k63/CRAG) · [STGCN Traffic Forecasting](https://github.com/Aditya-k63/stgcn-traffic-forecasting) · [Customer Churn API](https://github.com/Aditya-k63/churn-prediction-ml-api) · [Crypto Direction Predictor](https://github.com/Aditya-k63/crypto-direction-predictor) · [Heart Disease Prediction](https://github.com/Aditya-k63/Heart-Disease-Prediction) · [Ticket Categorizer](https://github.com/Aditya-k63/Ticket-Categorizer) · [MLOps Batch Job](https://github.com/Aditya-k63/mlops-task) · [RAG Assistant](https://github.com/Aditya-k63/Rag) · [DSA / LeetCode](https://github.com/Aditya-k63/dsa_repo)
@@ -247,7 +276,7 @@ Problem → Data / Documents → Retrieval or ML Pipeline → Model / LLM
 
 ## Let's Connect
 
-I am interested in opportunities and collaborations around **AI/ML engineering, Generative AI, RAG, intelligent agents, and backend systems**.
+I am interested in opportunities and collaborations around **AI/ML engineering, Generative AI, RAG, intelligent agents, SDE, and backend systems**.
 
 <div align="center">
 
